@@ -27,7 +27,7 @@
             android:layout_height="wrap_content"
             android:fontFamily="@font/alata"
             android:gravity="center"
-            android:text="GYMNASTICS APP"
+            android:text="@string/app_name"
             android:textSize="24sp"
             android:textStyle="bold" />
 
@@ -42,7 +42,8 @@
                 android:id="@+id/tvScoreLabel"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="SCORE"
+                android:text="@string/label_score"
+                android:textSize="34sp"
                 android:textStyle="bold" />
 
             <TextView
@@ -50,9 +51,10 @@
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="12dp"
+                android:shadowColor="#525151"
                 android:text="0"
-                android:textColor="@color/blue"
-                android:textSize="32sp" />
+                android:textColor="@color/yellow"
+                android:textSize="70sp" />
         </LinearLayout>
 
         <LinearLayout
@@ -66,7 +68,7 @@
                 android:id="@+id/tvElementLabel"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="ELEMENT"
+                android:text="@string/label_element"
                 android:textStyle="bold" />
 
             <TextView
@@ -96,7 +98,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="24dp"
-        android:text="Perform"
+        android:text="@string/btn_perform"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/tvStatus" />
@@ -106,7 +108,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        android:text="Deduction"
+        android:text="@string/btn_deduct"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/btnPerform" />
@@ -116,7 +118,7 @@
         android:layout_width="0dp"
         android:layout_height="wrap_content"
         android:layout_marginTop="12dp"
-        android:text="Reset"
+        android:text="@string/btn_reset"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/btnDeduction" />

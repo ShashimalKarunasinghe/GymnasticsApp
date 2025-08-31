@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Aplicación de Gimnasia</string>
+
+    <!-- Labels -->
+    <string name="label_score">Puntuación</string>
+    <string name="label_element">Elemento</string>
+
+    <!-- Buttons -->
+    <string name="btn_perform">Ejecutar</string>
+    <string name="btn_deduct">Deducción</string>
+    <string name="btn_reset">Reiniciar</string>
+
+    <!-- Messages -->
+    <string name="msg_cannot_perform_ended">No se puede ejecutar - la rutina terminó. Pulsa Reiniciar.</string>
+    <string name="msg_complete">Rutina completa - Pulsa Reiniciar para empezar de nuevo.</string>
+    <string name="msg_deduct_before_first">No hay deducciones antes de completar el primer elemento.</string>
+    <string name="msg_no_deduct_after_end">No hay deducciones después de completar la rutina. Pulsa Reiniciar.</string>
+    <string name="msg_deduction_taken">Deducción aplicada - rutina terminada. Pulsa Reiniciar.</string>
+</resources>

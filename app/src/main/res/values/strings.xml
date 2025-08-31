@@ -1,3 +1,19 @@
 <resources>
-    <string name="app_name">Gymnastics App</string>
+    <string name="app_name">GYMNASTICS APP</string>
+
+    <!-- Labels -->
+    <string name="label_score">SCORE</string>
+    <string name="label_element">ELEMENT</string>
+
+    <!-- Buttons -->
+    <string name="btn_perform">PERFORM</string>
+    <string name="btn_deduct">DEDUCTION</string>
+    <string name="btn_reset">RESET</string>
+
+    <!-- Messages -->
+    <string name="msg_cannot_perform_ended">Cannot perform - routine has ended. Press Reset.</string>
+    <string name="msg_complete">Routine complete - Press Reset to start again.</string>
+    <string name="msg_deduct_before_first">No deductions before completing the first element.</string>
+    <string name="msg_no_deduct_after_end">No deductions after routine is complete. Press Reset.</string>
+    <string name="msg_deduction_taken">Deduction taken - routine ended. Press Reset to start again.</string>
 </resources>
